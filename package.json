@@ -1,0 +1,36 @@
+{
+  "name": "dsh-session-delete",
+  "version": "0.1.0",
+  "description": "Delete archived DSH Desktop conversation sessions from the conversation header.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/496268931/dsh-session-delete.git"
+  },
+  "homepage": "https://github.com/496268931/dsh-session-delete#readme",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ],
+      "platform": "web"
+    }
+  }
+}
